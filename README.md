@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Capsule Render -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Sanghyun%20Park&fontSize=50&fontAlignY=38&desc=Firmware%20%7C%20RTOS%20%26%20CAN%20%7C%20MCU%20Control%20%7C%20Embedded%20Linux&descFontSize=19&descAlignY=62&fontColor=ffffff&descColor=e6edf3" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Sanghyun%20Park&fontSize=50&fontAlignY=38&desc=Firmware%20%7C%20FreeRTOS%20%7C%20CAN%20%7C%20MCU%20%7C%20Embedded%20Linux&descFontSize=19&descAlignY=62&fontColor=ffffff&descColor=e6edf3" width="100%" alt="Header Banner" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=860&height=80&lines=%EB%B2%A0%EC%96%B4%EB%A9%94%ED%83%88+MCU%C2%B7FreeRTOS+CAN+%EC%A0%9C%EC%96%B4%EB%B6%80%ED%84%B0+%EB%A6%AC%EB%88%85%EC%8A%A4+%EC%BB%A4%EB%84%90+%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%2C+Edge+AI+%EB%B9%84%EC%A0%84+%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B9%8C%EC%A7%80;End-to-End+%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0+%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EB%8A%94+%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C+%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EC%9E%85%EB%8B%88%EB%8B%A4.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=900&height=80&lines=MCU+%EB%B2%A0%EC%96%B4%EB%A9%94%ED%83%88%C2%B7FreeRTOS+%EA%B8%B0%EB%B0%98+CAN+%EB%B6%84%EC%82%B0+ECU+%EC%A0%9C%EC%96%B4%EB%B6%80%ED%84%B0+%EB%A6%AC%EB%88%85%EC%8A%A4+%EC%BB%A4%EB%84%90+%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%2C+Edge+AI%EA%B9%8C%EC%A7%80;%EC%8B%A4%EC%8B%9C%EA%B0%84+%EC%A0%9C%EC%96%B4%EC%99%80+%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%95%88%EC%A0%84%EC%84%B1%EC%9D%84+%EC%84%A4%EA%B3%84%C2%B7%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EB%8A%94+%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C+SW+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EC%9E%85%EB%8B%88%EB%8B%A4.)](https://git.io/typing-svg)
 
 <br/>
 
