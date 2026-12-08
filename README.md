@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Capsule Render -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Sanghyun%20Park&fontSize=50&fontAlignY=38&desc=Firmware%20%7C%20MCU%20%7C%20Robotics%20Control%20%7C%20Embedded%20Linux&descFontSize=19&descAlignY=62&fontColor=ffffff&descColor=e6edf3" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Sanghyun%20Park&fontSize=50&fontAlignY=38&desc=Firmware%20%7C%20RTOS%20%26%20CAN%20%7C%20MCU%20Control%20%7C%20Embedded%20Linux&descFontSize=19&descAlignY=62&fontColor=ffffff&descColor=e6edf3" width="100%" alt="Header Banner" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=860&height=80&lines=%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4%EC%9D%98+%EC%A0%80%EC%88%98%EC%A4%80+%EC%A0%9C%EC%96%B4%28MCU%29%EB%B6%80%ED%84%B0+%EB%A6%AC%EB%88%85%EC%8A%A4+%EC%BB%A4%EB%84%90+%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%2C+%EC%98%A8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%28Edge+AI%29+%EB%B9%84%EC%A0%84+%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8%EA%B9%8C%EC%A7%80;End-to-End+%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0+%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EB%8A%94+%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C+%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EC%9E%85%EB%8B%88%EB%8B%A4.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=860&height=80&lines=%EB%B2%A0%EC%96%B4%EB%A9%94%ED%83%88+MCU%C2%B7FreeRTOS+CAN+%EC%A0%9C%EC%96%B4%EB%B6%80%ED%84%B0+%EB%A6%AC%EB%88%85%EC%8A%A4+%EC%BB%A4%EB%84%90+%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%2C+Edge+AI+%EB%B9%84%EC%A0%84+%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B9%8C%EC%A7%80;End-to-End+%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0+%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EB%8A%94+%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C+%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EC%9E%85%EB%8B%88%EB%8B%A4.)](https://git.io/typing-svg)
 
 <br/>
 
@@ -20,8 +20,9 @@
 
 ## 👨‍💻 About Me
 
-> **MCU 레지스터 제어(ARM Cortex-M4 / AVR)와 모터·센서 제어부터 리눅스 커널 디바이스 드라이버, 온디바이스(Edge AI) 시스템까지 설계하고 최적화하는 임베디드 SW 엔지니어입니다.**
+> **MCU 레지스터 제어(ARM Cortex-M3/M4 · AVR)와 FreeRTOS·CAN 분산 ECU 제어부터 리눅스 커널 디바이스 드라이버, 온디바이스(Edge AI) 시스템까지 설계하고 최적화하는 임베디드 SW 엔지니어입니다.**
 
+- 🚗 **RTOS & CAN Distributed ECU** : Dual STM32F103RB(`FreeRTOS`) + Jetson 기반 500 kbps CAN 분산 차량 제어기 설계, 이중 접점 비상정지(NC/NO)·워치독 페일세이프 및 엔코더 RPM 피드백 구현
 - 🐧 **Embedded Linux & Kernel Driver** : Jetson Orin Nano 리눅스 커널 5.15 캐릭터 디바이스 드라이버(`.ko`) 3종 설계, 엔코더 FSM 채터링 차단 및 `wait_queue` 블로킹 I/O 구현
 - 🧠 **On-Device Edge AI & Smart Factory** : Jetson ↔ STM32 양방향 UART 공정 제어, Linux `v4l2-ctl` 하드웨어 카메라 튜닝 및 `QThread` 비동기 파이프라인 개발
 - ⚡ **Automotive & MCU Control** : ARM Cortex-M4 레지스터 직접 제어(`RCC`, `TIM`, `SysTick`, `USART`), DC/서보 모터 PWM 불감대 보정 및 급변속 방지 안전 인터락 구현
@@ -41,12 +42,13 @@
 ![Bash / Shell](https://img.shields.io/badge/Shell_Script-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### ⚡ Microcontrollers & Hardware Control
-![ARM Cortex-M4](https://img.shields.io/badge/ARM_Cortex--M4-0091BD?style=flat-square&logo=arm&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32F411RE-032347?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ARM Cortex-M](https://img.shields.io/badge/ARM_Cortex--M3%2FM4-0091BD?style=flat-square&logo=arm&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32F411RE_%7C_F103RB-032347?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=flat-square)
 ![CMSIS](https://img.shields.io/badge/CMSIS_Bare--Metal-00599C?style=flat-square)
 ![AVR](https://img.shields.io/badge/AVR_ATmega128-000000?style=flat-square&logo=microchip&logoColor=white)
 ![PWM](https://img.shields.io/badge/Timer_PWM_%7C_SysTick_%7C_EXTI-2E7D32?style=flat-square)
-![Protocols](https://img.shields.io/badge/Protocols-UART_%7C_I2C_%7C_1--Wire_%7C_TCP%2FIP-555555?style=flat-square)
+![Protocols](https://img.shields.io/badge/Protocols-CAN_%7C_UART_%7C_I2C_%7C_1--Wire_%7C_TCP%2FIP-555555?style=flat-square)
 
 ### 🐧 Embedded Linux & Kernel
 ![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson_Orin_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white)
@@ -74,6 +76,7 @@
 
 | Project | Description & Key Tech | Key Contributions | Link |
 | :--- | :--- | :--- | :---: |
+| **CAN RTOS Project**<br/><sub>FreeRTOS & CAN 분산 ECU 제어</sub> | **Dual STM32(FreeRTOS) & Jetson 기반 CAN 분산 차량 제어 시스템**<br/><br/>![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=flat-square) ![STM32](https://img.shields.io/badge/STM32F103RB-032347?style=flat-square&logo=stmicroelectronics&logoColor=white)<br/>![CAN](https://img.shields.io/badge/CAN_500kbps-D32F2F?style=flat-square) ![Jetson](https://img.shields.io/badge/Jetson_Python-76B900?style=flat-square&logo=nvidia&logoColor=white) | • Jetson(휠·페달) ↔ Input ECU ↔ Motor ECU 3노드 CAN(500 kbps) 분산 제어 구축<br/>• FreeRTOS 멀티태스크(`Safety`, `CanTx/Rx`, `Drive`, `Feedback`) 및 공용 CAN ID(`0x050`~`0x200`) 설계<br/>• 이중 접점 E-Stop(NC/NO 단선·단락 감지), 300ms CAN 워치독, 시동·브레이크 오버라이드 인터락 구현<br/>• 서보 슬루율·엔진 브레이크 가감속 제어 및 `TIM2` 엔코더 RPM 100ms 실시간 CAN 피드백 | [View Repo](https://github.com/qkrtkdgus010208/CAN_RTOS_Project) |
 | **Linux Device Driver**<br/><sub>Jetson 임베디드 리눅스 드라이버</sub> | **Jetson Orin Nano 커널 캐릭터 디바이스 드라이버**<br/><br/>![Linux](https://img.shields.io/badge/Kernel_5.15-FCC624?style=flat-square&logo=linux&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)<br/>![CharDev](https://img.shields.io/badge/CharDev-00599C?style=flat-square) ![IOCTL](https://img.shields.io/badge/IOCTL-4E5D6C?style=flat-square) | • 엔코더·모터·LED 커널 디바이스 드라이버(`.ko`) 3종 구현<br/>• 16-State 쿼드러처 FSM으로 엔코더 채터링(노이즈) 차단<br/>• 디텐트 언래치 로직으로 역회전 전환 시 첫 클릭 지연 해결<br/>• `spinlock` 및 `wait_queue` 블로킹 I/O로 유휴 CPU 0% 달성 | [View Repo](https://github.com/qkrtkdgus010208/Linux_Device_Driver) |
 | **AI Standard Process System**<br/><sub>Edge AI & STM32 공정 제어</sub> | **Edge AI & STM32 스마트 팩토리 자동화 시스템**<br/><br/>![NVIDIA Jetson](https://img.shields.io/badge/Jetson_Orin_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white) ![STM32](https://img.shields.io/badge/STM32F411RE-032347?style=flat-square&logo=stmicroelectronics&logoColor=white)<br/>![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO26n-00FFFF?style=flat-square&logo=yolo&logoColor=black) | • Jetson ↔ STM32 양방향 UART 통신 및 5-State 공정 FSM 설계<br/>• Linux `v4l2-ctl` 카메라 노출·화이트밸런스 고정으로 오검출 해결<br/>• `QThread` 멀티스레드 분리로 30FPS 실시간 영상·AI 판정 구현<br/>• 케이블 재연결(Hot-plug) 감지 및 STM32 공정 단계 자동 복구 | [View Repo](https://github.com/qkrtkdgus010208/AI_Standard_Process_System) |
 | **Qt ARM Vehicle Control**<br/><sub>스마트 차량 전장 제어 시스템</sub> | **Cortex-M4 & Qt 기반 차량 원격 제어 및 모니터링 시스템**<br/><br/>![STM32](https://img.shields.io/badge/Cortex--M4-0091BD?style=flat-square&logo=arm&logoColor=white) ![Qt](https://img.shields.io/badge/Qt_C++-41CD52?style=flat-square&logo=qt&logoColor=white)<br/>![UART](https://img.shields.io/badge/UART-4E5D6C?style=flat-square) ![Sensors](https://img.shields.io/badge/DC%2FServo_Motor-FF6F00?style=flat-square) | • HAL 없이 Cortex-M4 레지스터 직접 제어(`RCC`, `TIM`, `USART`)<br/>• 구동 DC 모터(10kHz, 불감대 보정) 및 조향 서보(50Hz) PWM 제어<br/>• `TIM4` 인터럽트와 온습도 센서(DHT11) 충돌을 `SysTick` 분리로 해결<br/>• 주행 중 급변속(D↔R) 역기전력 방지 브레이크 데드타임·인터락 적용 | [View Repo](https://github.com/qkrtkdgus010208/Qt_ARM-Vehicle_Control_System) |
